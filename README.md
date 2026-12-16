@@ -15,6 +15,22 @@ Start the Vite web interface in a second terminal:
 cd web && npm install --no-package-lock && npm run dev
 ```
 
+## HTTP Routes
+
+- `GET /api/health`
+- `POST /v1/scan/input` / `POST /v1/scan/output`
+- `POST /v1/spotlight`
+- `POST /v1/canary/mint` / `GET /v1/canary/list`
+- `GET /v1/benchmark/run`
+- `GET /v1/events`
+
+## Tests
+
+```bash
+go test -race ./...
+cd web && npm test && npx tsc --noEmit
+```
+
 ## License
 
 MIT
