@@ -97,7 +97,7 @@ export function CanaryTripwirePanel({
           </div>
 
           <ul className="canary-list">
-            {canaries.map((tok) => (
+            {(canaries ?? []).map((tok) => (
               <li key={tok.id} className="canary-item">
                 <div className="canary-top">
                   <strong className="mono">{tok.token}</strong>
@@ -132,8 +132,8 @@ export function CanaryTripwirePanel({
                 <span className={clsx("verdict-pill", `verdict-${outputScan.verdict}`)}>
                   {outputScan.verdict.toUpperCase()}
                 </span>
-                <span className="metric-chip">Leaks: {outputScan.canary_leaks.length}</span>
-                <span className="metric-chip">Beacons: {outputScan.exfil_matches.length}</span>
+                <span className="metric-chip">Leaks: {(outputScan.canary_leaks ?? []).length}</span>
+                <span className="metric-chip">Beacons: {(outputScan.exfil_matches ?? []).length}</span>
                 <span className="metric-chip">{formatMicros(outputScan.latency_micros)}</span>
               </div>
               <pre className="mono-pre">{outputScan.sanitized_output}</pre>
@@ -181,11 +181,11 @@ export function CanaryTripwirePanel({
           )}
 
           <h3>4. Recent Firewall Audit Stream</h3>
-          {events.length === 0 ? (
+          {(events ?? []).length === 0 ? (
             <p className="muted-copy">No audit events recorded yet in this session.</p>
           ) : (
             <ul className="audit-list">
-              {events.slice(0, 8).map((evt) => (
+              {(events ?? []).slice(0, 8).map((evt) => (
                 <li key={evt.id} className="audit-item">
                   <span className={clsx("verdict-pill", `verdict-${evt.verdict}`)}>
                     {evt.verdict}

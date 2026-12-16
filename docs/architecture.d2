@@ -1,0 +1,50 @@
+grid-rows: 1
+horizontal-gap: 96
+
+ingress: "" {
+  style.opacity: 0
+  grid-columns: 1
+  input: Untrusted Input {
+    height: 62
+  }
+}
+
+firewall: Firewall Inspection Zone {
+  label.near: bottom-center
+  grid-rows: 2
+  grid-columns: 3
+  horizontal-gap: 76
+  vertical-gap: 64
+
+  decoder: Unicode & 4x Decoder {
+    shape: hexagon
+  }
+  rules: Injection & Exfil Rules {
+    shape: hexagon
+  }
+  spotlight: Nonce Spotlighter
+  spacer1: "" {
+    style.opacity: 0
+  }
+  spacer2: "" {
+    style.opacity: 0
+  }
+  canary: Output Canary Guard
+
+  decoder -> rules: strip & unwrap
+  rules -> spotlight: allow / sanitize
+}
+
+out: "" {
+  style.opacity: 0
+  grid-columns: 1
+  vertical-gap: 64
+  llm: Model Runtime
+  audit: Verdict & SSE Log
+}
+
+ingress.input -> firewall.decoder: raw bytes
+firewall.spotlight -> out.llm: wrapped prompt
+out.llm -> firewall.canary: model output
+firewall.rules -> out.audit: block event
+firewall.canary -> out.audit: leak tripwire

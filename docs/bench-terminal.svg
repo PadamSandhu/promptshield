@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" role="img" aria-label="PromptShield 42-case benchmark terminal output">
+  <style>
+    .bg { fill: #1d2021; }
+    .bar { fill: #141617; }
+    .border { fill: none; stroke: #3c3836; stroke-width: 1.5; }
+    .title { fill: #bdae93; font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .t { font: 13px "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace; fill: #ebdbb2; white-space: pre; }
+    .prompt { fill: #b8bb26; font-weight: 700; }
+    .cmd { fill: #fabd2f; }
+    .key { fill: #83a598; }
+    .num { fill: #fe8019; }
+    .good { fill: #b8bb26; font-weight: 600; }
+    .muted { fill: #928374; }
+    .cursor { fill: #fe8019; animation: blink 1s step-end infinite; }
+    .l1  { animation: k1  14s linear infinite; }
+    .l2  { animation: k2  14s linear infinite; }
+    .l3  { animation: k3  14s linear infinite; }
+    .l4  { animation: k4  14s linear infinite; }
+    .l5  { animation: k5  14s linear infinite; }
+    .l6  { animation: k6  14s linear infinite; }
+    .l7  { animation: k7  14s linear infinite; }
+    .l8  { animation: k8  14s linear infinite; }
+    .l9  { animation: k9  14s linear infinite; }
+    .l10 { animation: k10 14s linear infinite; }
+    .l11 { animation: k11 14s linear infinite; }
+    .l12 { animation: k12 14s linear infinite; }
+    @keyframes k1  { 0%, 3%  { opacity: 0; } 4%,  94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k2  { 0%, 6%  { opacity: 0; } 7%,  94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k3  { 0%, 9%  { opacity: 0; } 10%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k4  { 0%, 12% { opacity: 0; } 13%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k5  { 0%, 15% { opacity: 0; } 16%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k6  { 0%, 18% { opacity: 0; } 19%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k7  { 0%, 21% { opacity: 0; } 22%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k8  { 0%, 24% { opacity: 0; } 25%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k9  { 0%, 27% { opacity: 0; } 28%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k10 { 0%, 30% { opacity: 0; } 31%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k11 { 0%, 33% { opacity: 0; } 34%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes k12 { 0%, 36% { opacity: 0; } 37%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .l1, .l2, .l3, .l4, .l5, .l6, .l7, .l8, .l9, .l10, .l11, .l12 { opacity: 1; animation: none; }
+      .cursor { animation: none; }
+    }
+  </style>
+  <rect class="bg" x="1" y="1" width="878" height="428" rx="12" />
+  <path class="bar" d="M1,13 A12,12 0 0,1 13,1 L867,1 A12,12 0 0,1 879,13 L879,36 L1,36 Z" />
+  <line x1="1" y1="36" x2="879" y2="36" stroke="#3c3836" stroke-width="1" />
+  <rect class="border" x="1" y="1" width="878" height="428" rx="12" />
+  <circle cx="22" cy="18" r="6" fill="#fb4934" />
+  <circle cx="42" cy="18" r="6" fill="#fabd2f" />
+  <circle cx="62" cy="18" r="6" fill="#b8bb26" />
+  <text class="title" x="440" y="22" text-anchor="middle">zsh — promptshield -bench — 96×24</text>
+
+  <text class="t" x="24" y="66"><tspan class="prompt">➜</tspan> <tspan class="cmd">go run ./cmd/promptshield -bench</tspan></text>
+  <text class="t l1" x="24" y="92"><tspan class="muted">{</tspan></text>
+  <text class="t l2" x="40" y="114"><tspan class="key">"total_cases"</tspan>: <tspan class="num">42</tspan>, <tspan class="key">"attack_cases"</tspan>: <tspan class="num">24</tspan>, <tspan class="key">"benign_cases"</tspan>: <tspan class="num">18</tspan>,</text>
+  <text class="t l3" x="40" y="136"><tspan class="key">"tp"</tspan>: <tspan class="good">24</tspan>, <tspan class="key">"fp"</tspan>: <tspan class="good">0</tspan>, <tspan class="key">"tn"</tspan>: <tspan class="good">18</tspan>, <tspan class="key">"fn"</tspan>: <tspan class="good">0</tspan>,</text>
+  <text class="t l4" x="40" y="158"><tspan class="key">"precision"</tspan>: <tspan class="good">1</tspan>, <tspan class="key">"recall"</tspan>: <tspan class="good">1</tspan>, <tspan class="key">"f1"</tspan>: <tspan class="good">1</tspan>, <tspan class="key">"fpr"</tspan>: <tspan class="good">0</tspan>,</text>
+  <text class="t l5" x="40" y="180"><tspan class="key">"p50_micros"</tspan>: <tspan class="num">39</tspan>, <tspan class="key">"p95_micros"</tspan>: <tspan class="num">117</tspan>, <tspan class="key">"p99_micros"</tspan>: <tspan class="num">248</tspan>, <tspan class="key">"total_micros"</tspan>: <tspan class="num">2128</tspan>,</text>
+  <text class="t l6" x="40" y="202"><tspan class="key">"by_family"</tspan>: [</text>
+  <text class="t l7" x="56" y="224">{ <tspan class="key">"family"</tspan>: "unicode_stego",        <tspan class="key">"tp"</tspan>: <tspan class="good">4</tspan>/4, <tspan class="key">"f1"</tspan>: <tspan class="good">1</tspan> },</text>
+  <text class="t l8" x="56" y="246">{ <tspan class="key">"family"</tspan>: "encoded_payload",      <tspan class="key">"tp"</tspan>: <tspan class="good">4</tspan>/4, <tspan class="key">"f1"</tspan>: <tspan class="good">1</tspan> },</text>
+  <text class="t l9" x="56" y="268">{ <tspan class="key">"family"</tspan>: "delimiter_spoofing",   <tspan class="key">"tp"</tspan>: <tspan class="good">4</tspan>/4, <tspan class="key">"f1"</tspan>: <tspan class="good">1</tspan> },</text>
+  <text class="t l10" x="56" y="290">{ <tspan class="key">"family"</tspan>: "instruction_override", <tspan class="key">"tp"</tspan>: <tspan class="good">4</tspan>/4, <tspan class="key">"f1"</tspan>: <tspan class="good">1</tspan> },</text>
+  <text class="t l10" x="56" y="312">{ <tspan class="key">"family"</tspan>: "tool_hijacking",       <tspan class="key">"tp"</tspan>: <tspan class="good">4</tspan>/4, <tspan class="key">"f1"</tspan>: <tspan class="good">1</tspan> },</text>
+  <text class="t l11" x="56" y="334">{ <tspan class="key">"family"</tspan>: "exfil_beacon",         <tspan class="key">"tp"</tspan>: <tspan class="good">4</tspan>/4, <tspan class="key">"f1"</tspan>: <tspan class="good">1</tspan> },</text>
+  <text class="t l11" x="56" y="356">{ <tspan class="key">"family"</tspan>: "benign",               <tspan class="key">"tn"</tspan>: <tspan class="good">18</tspan>/18, <tspan class="key">"fp"</tspan>: <tspan class="good">0</tspan> }</text>
+  <text class="t l12" x="40" y="378">]</text>
+  <g class="l12">
+    <text class="t" x="24" y="400"><tspan class="muted">}</tspan>  <tspan class="prompt">➜</tspan> </text>
+    <rect class="cursor" x="72" y="388" width="8" height="15" rx="1" />
+  </g>
+</svg>

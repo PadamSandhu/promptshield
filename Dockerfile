@@ -1,7 +1,7 @@
 FROM node:24-alpine AS web-builder
 WORKDIR /src/web
 COPY web/package.json ./
-RUN npm install --no-package-lock
+RUN npm install
 COPY web/ ./
 RUN npm run build
 

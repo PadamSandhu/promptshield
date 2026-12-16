@@ -171,7 +171,10 @@ export function App({ initialTab = "scanner" }: AppProps) {
     <div className="app-shell">
       <header className="topbar">
         <div className="brand-block">
-          <div className="brand-mark">PS</div>
+          <div className="appliance-status mono">
+            <span className="appliance-dot" aria-hidden="true" />
+            <span>promptshield // v1.0</span>
+          </div>
           <div>
             <h1>PromptShield</h1>
             <p className="brand-tagline">

@@ -1,7 +1,7 @@
 .PHONY: build test test-go test-web bench run clean
 
 build:
-	cd web && npm install --no-package-lock && npm run build
+	cd web && npm install && npm run build
 	mkdir -p bin
 	go build -o bin/promptshield ./cmd/promptshield
 
